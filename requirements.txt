@@ -1,0 +1,9 @@
+# Smart Browser Automation 依赖
+
+# 可选：如果需要真实浏览器功能
+# selenium>=4.0.0
+# webdriver-manager>=3.0.0
+
+# 工具
+# pyyaml>=5.0.0
+# pandas>=1.0.0

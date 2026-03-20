@@ -1,0 +1,42 @@
+# 自动结账流程示例
+
+steps:
+  - action: open
+    url: https://shop.com/product/123
+  
+  - action: wait
+    element: "add-to-cart"
+    timeout: 2
+  
+  - action: click
+    element: "add-to-cart"
+  
+  - action: wait
+    element: "checkout-button"
+  
+  - action: scroll
+    direction: "down"
+  
+  - action: type
+    element: "email"
+    text: "user@example.com"
+  
+  - action: type
+    element: "password"
+    text: "secure_password"
+  
+  - action: click
+    element: "login-button"
+  
+  - action: type
+    element: "address"
+    text: "123 Main St, New York, NY 10001"
+  
+  - action: type
+    element: "card-number"
+    text: "4111111111111111"
+  
+  - action: screenshot
+    file: "checkout_step.png"
+  
+  - action: close
